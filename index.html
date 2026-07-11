@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Saksham — Full Stack Developer</title>
+  <title>Saksham — AI/ML Enthusiast & Full Stack Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;700;800;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
@@ -218,7 +218,7 @@
       font-size: 1rem;
       color: var(--muted);
       line-height: 1.7;
-      max-width: 420px;
+      max-width: 440px;
       margin-bottom: 2.5rem;
       opacity: 0;
       animation: fadeUp 0.8s ease forwards 0.6s;
@@ -474,6 +474,16 @@
       content: '▹';
       color: var(--accent);
     }
+    .skills-subhead {
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      color: var(--muted);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin-top: 1.6rem;
+      margin-bottom: 0.6rem;
+    }
+    .skills-subhead:first-of-type { margin-top: 2rem; }
 
     /* EXPERIENCE */
     #experience { }
@@ -610,7 +620,7 @@
     .marquee-track {
       display: flex;
       gap: 3rem;
-      animation: marquee 20s linear infinite;
+      animation: marquee 22s linear infinite;
       white-space: nowrap;
     }
     .marquee-item {
@@ -834,12 +844,12 @@
   <div class="hero-glow2"></div>
 
   <div class="hero-left">
-    <div class="hero-tag">Available for Opportunities · 2026</div>
+    <div class="hero-tag">Open to Internships · 2026</div>
     <h1 class="hero-name">
       <span class="line1">Saksham</span>
     </h1>
     <p class="hero-desc">
-      <strong>Full Stack Developer</strong> & open source contributor building real-world web applications. CS undergrad at IK Gujral PTU — shipping code that matters.
+      <strong>CS undergrad</strong> exploring <strong>AI/ML & GenAI</strong>, building on a full-stack foundation. Currently learning by shipping — models, explainable AI layers, and the apps that put them to use.
     </p>
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary">View My Work</a>
@@ -855,7 +865,7 @@
         <span class="stat-label">Projects</span>
       </div>
       <div class="stat">
-        <span class="stat-num">8.6</span>
+        <span class="stat-num">8.3</span>
         <span class="stat-label">Current SGPA</span>
       </div>
     </div>
@@ -874,26 +884,26 @@
           <span class="t-prompt">~$</span>
           <span class="t-cmd">whoami</span>
         </div>
-        <div class="t-out">→ <span class="hl">Saksham</span> | Full Stack Dev</div>
+        <div class="t-out">→ <span class="hl">Saksham</span> | AI/ML Learner & Full Stack Dev</div>
         <br>
         <div class="t-line">
           <span class="t-prompt">~$</span>
           <span class="t-cmd">cat skills.json</span>
         </div>
         <div class="t-out">{</div>
-        <div class="t-out">&nbsp; "frontend": [<span class="hl">"React"</span>, <span class="hl">"HTML5"</span>, <span class="hl">"CSS3"</span>],</div>
-        <div class="t-out">&nbsp; "backend": [<span class="hl2">"Node"</span>, <span class="hl2">"Express"</span>],</div>
-        <div class="t-out">&nbsp; "db": [<span class="hl3">"MongoDB"</span>, <span class="hl3">"Firebase"</span>],</div>
-        <div class="t-out">&nbsp; "lang": [<span class="hl">"JS"</span>, <span class="hl">"C++"</span>, <span class="hl">"Python"</span>]</div>
+        <div class="t-out">&nbsp; "ml": [<span class="hl">"Scikit-learn"</span>, <span class="hl">"Pandas"</span>, <span class="hl">"NumPy"</span>],</div>
+        <div class="t-out">&nbsp; "genai": [<span class="hl2">"Gemini API"</span>, <span class="hl2">"Prompt Eng."</span>],</div>
+        <div class="t-out">&nbsp; "fullstack": [<span class="hl3">"React"</span>, <span class="hl3">"Flask"</span>, <span class="hl3">"MongoDB"</span>],</div>
+        <div class="t-out">&nbsp; "lang": [<span class="hl">"Python"</span>, <span class="hl">"JS"</span>, <span class="hl">"C++"</span>]</div>
         <div class="t-out">}</div>
         <br>
         <div class="t-line">
           <span class="t-prompt">~$</span>
           <span class="t-cmd">git log --oneline -3</span>
         </div>
-        <div class="t-out"><span class="hl3">a3f9b1c</span> feat: GSSoC 2026 contributions</div>
-        <div class="t-out"><span class="hl3">d12c4e8</span> build: LOCOBUS admin dashboard</div>
-        <div class="t-out"><span class="hl3">8b7a2f5</span> init: SIH 2025 finalist project</div>
+        <div class="t-out"><span class="hl3">c7e2a9f</span> feat: Credence AI explainable loan model</div>
+        <div class="t-out"><span class="hl3">a3f9b1c</span> build: License Mgmt module @ Codevocado</div>
+        <div class="t-out"><span class="hl3">8b7a2f5</span> init: SIH 2025 finalist — LOCOBUS</div>
         <br>
         <div class="t-line">
           <span class="t-prompt">~$</span>
@@ -915,19 +925,26 @@
       </div>
     </div>
     <div class="about-text reveal">
-      <h2 class="section-title">Building the<br>web, one<br>commit at a time.</h2>
-      <p>I'm a <strong>Computer Science undergrad</strong> at IK Gujral Punjab Technical University, deeply passionate about full-stack development and open source. I love turning complex ideas into clean, functional software.</p>
-      <p>From building a <strong>real-time bus tracking system</strong> that made it to the SIH 2025 national finals, to contributing to open source through GSSoC 2026 — I thrive at the intersection of <strong>creativity and engineering</strong>.</p>
-      <p>When I'm not shipping code, I'm grinding DSA problems on LeetCode or exploring how AI is reshaping software development.</p>
+      <h2 class="section-title">Exploring AI/ML,<br>building on a<br>full-stack base.</h2>
+      <p>I'm a <strong>Computer Science undergrad</strong> at IK Gujral Punjab Technical University, currently exploring <strong>AI/ML and Generative AI</strong> — while staying grounded in the full-stack skills (React, Node, MongoDB)</p>
+      <p>I'm a <strong>Google Gemini Student Ambassador</strong> and hold an <strong>Oracle Cloud Infrastructure Generative AI Professional</strong> certification course only. I'm intered as a <strong>Python Full Stack Intern at Codevocado</strong>
+      <p>Most recently I built <strong>Credence AI</strong>, a Machine Learning loan eligibility system — my first real ML project end to end. I'm still learning and practicing daily, one model and one commit at a time.</p>
+      <div class="skills-subhead">AI / ML</div>
       <div class="skills-grid">
-        <div class="skill-tag">JavaScript (ES6+)</div>
+        <div class="skill-tag">Python</div>
+        <div class="skill-tag">Scikit-learn</div>
+        <div class="skill-tag">Pandas / NumPy</div>
+        <div class="skill-tag">Gemini API</div>
+        <div class="skill-tag">Prompt Engineering</div>
+        <div class="skill-tag">Streamlit</div>
+      </div>
+      <div class="skills-subhead">Full Stack</div>
+      <div class="skills-grid">
         <div class="skill-tag">React.js</div>
         <div class="skill-tag">Node.js / Express</div>
-        <div class="skill-tag">MongoDB / Firebase</div>
-        <div class="skill-tag">C++ / Python</div>
+        <div class="skill-tag">MongoDB</div>
+        <div class="skill-tag">Flask</div>
         <div class="skill-tag">Git & GitHub</div>
-        <div class="skill-tag">Tailwind CSS</div>
-        <div class="skill-tag">REST APIs</div>
       </div>
     </div>
   </div>
@@ -941,9 +958,25 @@
     <div class="exp-item reveal">
       <div class="exp-date">May 2026 – Present</div>
       <div>
+        <div class="exp-role">Python Full Stack Intern</div>
+        <div class="exp-company">Codevocado</div>
+        <div class="exp-desc">Working on an License Management System within a small, fast-moving team. Built a Flask-based License Management module and developed a rich MathML/question editor (tinyMCE) with a custom toolbar.</div>
+      </div>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-date">2026 – Present</div>
+      <div>
+        <div class="exp-role">Google Gemini Student Ambassador</div>
+        <div class="exp-company">Google · GID 9258</div>
+        <div class="exp-desc">Representing Google Gemini on campus — creating content and driving awareness around Generative AI tools and applications for students.</div>
+      </div>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-date">2026</div>
+      <div>
         <div class="exp-role">Open Source Contributor</div>
         <div class="exp-company">GirlScript Summer of Code (GSSoC 2026)</div>
-        <div class="exp-desc">Selected as a contributor in one of India's largest open source programs. Contributing to real-world projects using JavaScript and React.js through pull requests, code reviews, and issue tracking on GitHub.</div>
+        <div class="exp-desc">Contributing to real-world open source projects through pull requests, code reviews, and issue tracking on GitHub.</div>
       </div>
     </div>
     <div class="exp-item reveal">
@@ -951,7 +984,7 @@
       <div>
         <div class="exp-role">Team Finalist</div>
         <div class="exp-company">Smart India Hackathon (SIH) 2025 — Punjab</div>
-        <div class="exp-desc">Selected as a national-level finalist in India's largest hackathon. Collaborated with a cross-functional team to develop LOCOBUS — an innovative real-time transport management solution — under strict deadlines and high-pressure judging.</div>
+        <div class="exp-desc">National-level finalist in India's largest hackathon. Built LOCOBUS, a real-time bus tracking and transport management system, as part of a cross-functional team.</div>
       </div>
     </div>
   </div>
@@ -964,39 +997,40 @@
   <div class="projects-grid reveal">
     <div class="project-card">
       <div class="project-num">001</div>
-      <div class="project-name">LOCOBUS</div>
-      <div class="project-desc">Real-time bus tracking admin dashboard with fleet management and complaint modules. SIH 2025 national finalist project — built and led the entire frontend.</div>
+      <div class="project-name">Credence AI</div>
+      <div class="project-desc">AI-powered loan eligibility assessment system with a Naive Bayes classifier, explainable AI layer, what-if analysis, and bank-grade PDF report generation.</div>
       <div class="project-stack">
-        <span class="stack-tag">HTML</span>
-        <span class="stack-tag">CSS</span>
-        <span class="stack-tag">JavaScript</span>
-        <span class="stack-tag">Firebase</span>
-        <span class="stack-tag">Firestore</span>
+        <span class="stack-tag">Python</span>
+        <span class="stack-tag">Streamlit</span>
+        <span class="stack-tag">Scikit-learn</span>
+        <span class="stack-tag">ReportLab</span>
+        <span class="stack-tag">Joblib</span>
+        <span class="stack-tag">PDF Reports</span>
       </div>
-      <a href="https://github.com/saksham-official" class="project-link" target="_blank">View on GitHub →</a>
+      <a href="https://github.com/Saksham-2202/CredenceAI" class="project-link" target="_blank">View on GitHub →</a>
     </div>
     <div class="project-card">
       <div class="project-num">002</div>
-      <div class="project-name">Quiz Application</div>
-      <div class="project-desc">Interactive single-page quiz app with dynamic question rendering, real-time score tracking, countdown timer, and instant answer validation with result summaries.</div>
+      <div class="project-name">License Management System</div>
+      <div class="project-desc">Flask-based license management module built during my internship at Codevocado.</div>
       <div class="project-stack">
-        <span class="stack-tag">HTML</span>
-        <span class="stack-tag">CSS</span>
-        <span class="stack-tag">JavaScript</span>
+        <span class="stack-tag">Flask</span>
+        <span class="stack-tag">Python</span>
+        <span class="stack-tag">Jinja2</span>
+        <span class="stack-tag">MySQL</span>
       </div>
-      <a href="https://github.com/saksham-official" class="project-link" target="_blank">View on GitHub →</a>
+      
     </div>
     <div class="project-card">
       <div class="project-num">003</div>
-      <div class="project-name">Dog Breed Finder</div>
-      <div class="project-desc">Web app integrating a REST API to fetch and display breed-specific dog images. Practiced async/await, Fetch API, DOM manipulation, error handling, and responsive grid layouts.</div>
+      <div class="project-name">LOCOBUS</div>
+      <div class="project-desc">Real-time bus tracking admin dashboard with fleet management and complaint modules. Worked mainly on Frontend. SIH 2025 national finalist project — built and led the entire frontend.</div>
       <div class="project-stack">
-        <span class="stack-tag">HTML</span>
-        <span class="stack-tag">CSS</span>
-        <span class="stack-tag">JavaScript</span>
-        <span class="stack-tag">REST API</span>
+        <span class="stack-tag">HTML/CSS/JS</span>
+        <span class="stack-tag">Firebase</span>
+        <span class="stack-tag">Firestore</span>
       </div>
-      <a href="https://github.com/saksham-official" class="project-link" target="_blank">View on GitHub →</a>
+      <a href="https://github.com/Saksham-2202" class="project-link" target="_blank">View on GitHub →</a>
     </div>
   </div>
 </section>
@@ -1007,53 +1041,53 @@
 
   <div class="achievements-marquee">
     <div class="marquee-track">
+      <div class="marquee-item">Google Gemini Student Ambassador <span class="dot-sep">·</span></div>
       <div class="marquee-item">SIH 2025 National Finalist <span class="dot-sep">·</span></div>
+      <div class="marquee-item">Oracle GenAI Professional Course only <span class="dot-sep">·</span></div>
       <div class="marquee-item">GSSoC 2026 Contributor <span class="dot-sep">·</span></div>
       <div class="marquee-item">200+ LeetCode Problems <span class="dot-sep">·</span></div>
       <div class="marquee-item">PSB Hackathon Top 30 <span class="dot-sep">·</span></div>
-      <div class="marquee-item">Oracle Gen AI Course only <span class="dot-sep">·</span></div>
-      <div class="marquee-item">SGPA 8.6 <span class="dot-sep">·</span></div>
       <!-- duplicate for seamless loop -->
+      <div class="marquee-item">Google Gemini Student Ambassador <span class="dot-sep">·</span></div>
       <div class="marquee-item">SIH 2025 National Finalist <span class="dot-sep">·</span></div>
+      <div class="marquee-item">Oracle GenAI Professional Course only<span class="dot-sep">·</span></div>
       <div class="marquee-item">GSSoC 2026 Contributor <span class="dot-sep">·</span></div>
       <div class="marquee-item">200+ LeetCode Problems <span class="dot-sep">·</span></div>
       <div class="marquee-item">PSB Hackathon Top 30 <span class="dot-sep">·</span></div>
-      <div class="marquee-item">Oracle Gen AI Course only <span class="dot-sep">·</span></div>
-      <div class="marquee-item">SGPA 8.6 <span class="dot-sep">·</span></div>
     </div>
   </div>
 
   <h2 class="section-title reveal">Milestones<br>unlocked.</h2>
   <div class="achieve-grid reveal">
     <div class="achieve-card">
+      <span class="achieve-icon">✦</span>
+      <div class="achieve-title">Google Gemini Student Ambassador</div>
+      <div class="achieve-desc">Selected as a campus ambassador for Google Gemini (GID 9258), spreading awareness of Generative AI tools among students.</div>
+    </div>
+    <div class="achieve-card">
       <span class="achieve-icon">🏆</span>
       <div class="achieve-title">SIH 2025 National Finalist</div>
       <div class="achieve-desc">Developed LOCOBUS — a smart bus tracking and transport management system — and competed at the national level in India's biggest hackathon.</div>
     </div>
     <div class="achieve-card">
-      <span class="achieve-icon">🌍</span>
-      <div class="achieve-title">GSSoC 2026 Contributor</div>
-      <div class="achieve-desc">Selected to contribute to real-world open source projects in one of India's largest OSS programs, working with JavaScript and React.js.</div>
+      <span class="achieve-icon">☁️</span>
+      <div class="achieve-title">Oracle GenAI Professional course</div>
+      <div class="achieve-desc">Oracle Cloud Infrastructure 2025 Generative AI Professional cpurse only — covering LLMs, prompt engineering, and OCI AI services.</div>
     </div>
     <div class="achieve-card">
-      <span class="achieve-icon">💡</span>
-      <div class="achieve-title">PSB Hackathon — Top 30 Teams</div>
-      <div class="achieve-desc">Built a financial awareness quiz and fraud simulator for banking security education in 2025.</div>
+      <span class="achieve-icon">🌍</span>
+      <div class="achieve-title">GSSoC 2026 Contributor</div>
+      <div class="achieve-desc">Contributing to real-world open source projects in one of India's largest OSS programs.</div>
     </div>
     <div class="achieve-card">
       <span class="achieve-icon">🧠</span>
       <div class="achieve-title">200+ LeetCode Problems</div>
-      <div class="achieve-desc">Consistently practiced DSA — arrays, linked lists, trees, graphs, and dynamic programming — sharpening algorithmic thinking daily.</div>
+      <div class="achieve-desc">Consistently practiced DSA — arrays, graphs, and dynamic programming — sharpening algorithmic thinking daily.</div>
     </div>
     <div class="achieve-card">
-      <span class="achieve-icon">☁️</span>
-      <div class="achieve-title">Oracle Gen AI Professional(Course Only)</div>
-      <div class="achieve-desc">Gained foundational knowledge of Generative AI, LLMs, Prompt Engineering, and OCI AI Services (Oracle Cloud Infrastructure, 2025).</div>
-    </div>
-    <div class="achieve-card">
-      <span class="achieve-icon">🎓</span>
-      <div class="achieve-title">SGPA 8.6</div>
-      <div class="achieve-desc">Maintaining a strong academic record in the B.Tech CSE program at IK Gujral Punjab Technical University.</div>
+      <span class="achieve-icon">💡</span>
+      <div class="achieve-title">PSB Hackathon — Top 30 Teams</div>
+      <div class="achieve-desc">Built a financial awareness quiz and fraud simulator for banking security education.</div>
     </div>
   </div>
 </section>
@@ -1069,7 +1103,7 @@
         <div class="edu-school">IK Gujral Punjab Technical University, Jalandhar · Aug 2024 – Aug 2028</div>
       </div>
       <div>
-        <div class="edu-score">8.6</div>
+        <div class="edu-score">8.3</div>
         <div class="edu-year">SGPA</div>
       </div>
     </div>
@@ -1091,7 +1125,7 @@
   <div class="contact-inner reveal">
     <div class="section-label" style="justify-content:center;">06 / Contact</div>
     <div class="contact-big">Let's<br><span>Build</span><br>Together.</div>
-    <p class="contact-desc">I'm currently open to internships, collaborations, and open source contributions. If you have an idea or opportunity, let's talk.</p>
+    <p class="contact-desc">I'm currently open to internships, AI/ML collaborations, and open source contributions. If you have an idea or opportunity, let's talk.</p>
     <div class="contact-links">
       <a href="mailto:sakshamd863@gmail.com" class="contact-link">✉ Email Me : sakshamd863@gmail.com</a>
       <a href="https://github.com/Saksham-2202" class="contact-link" target="_blank">⌥ GitHub</a>
